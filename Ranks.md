@@ -14,5 +14,6 @@
 Well... its not that hard:
 
 1. Open your mysql database and go into the ``accounts`` table
-2. Change the column ``rank`` to the number you want (Look at the table at the top of this page)
+2. Change the column ``rank`` to the number you want for your account (Look at the table at the top of this page)
+ - You can also use a mysql query: ``UPDATE `accounts` SET `rank`=<your rank> WHERE `uuid`='<your email>'``
 3. You are done
