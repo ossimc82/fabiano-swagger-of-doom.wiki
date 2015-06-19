@@ -1,6 +1,6 @@
 ### MySQL Database
 
-The Alchemist from 06-18-2015, copy and paste this into your database to have it on your server.
+The Alchemist from 06-18-2015, [copy and paste this into your database](https://github.com/ossimc82/fabiano-swagger-of-doom/wiki/Database#how-to-insert-sql-to-your-database) to have it on your server.
 
 ```
 INSERT INTO `thealchemist` (`id`, `title`, `description`, `image`, `icon`, `contents`, `priceFirstInGold`, `priceFirstInToken`, `priceSecondInGold`, `startTime`, `endTime`) VALUES
