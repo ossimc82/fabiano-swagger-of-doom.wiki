@@ -1,6 +1,6 @@
 ### MySQL Database
 
-The Mystery Box from 06-18-2015, copy and paste this into your database to have it on your server.
+The Mystery Box from 06-18-2015, [copy and paste this into your database](https://github.com/ossimc82/fabiano-swagger-of-doom/wiki/Database#how-to-insert-sql-to-your-database) to have it on your server.
 
 ```
 INSERT INTO `mysteryboxes` (`id`, `title`, `weight`, `description`, `contents`, `priceAmount`, `priceCurrency`, `image`, `icon`, `salePrice`, `saleCurrency`, `saleEnd`, `startTime`, `boxEnd`) VALUES
